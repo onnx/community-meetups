@@ -64,6 +64,6 @@ Tracking for to-do items, due dates, owners, and notes
 
 | Session | Recording |
 | --- | --- |
-| Opening, steering committee and LF AI update | [Video](https://lf-aidata.atlassian.net/wiki/rest/api/content/14091402/child/attachment/att14091566/download) |
-| Partner and end-user stories | [Video](https://lf-aidata.atlassian.net/wiki/rest/api/content/14091402/child/attachment/att14091567/download) |
-| SIG and WG updates and wrap-up | [Video](https://lf-aidata.atlassian.net/wiki/rest/api/content/14091402/child/attachment/att14091568/download) |
+| Opening, steering committee and LF AI update | [Video](https://www.youtube.com/watch?v=GW8F9_ufTOM) |
+| Partner and end-user stories | [Video](https://www.youtube.com/watch?v=RlRvLkpWWvQ) |
+| SIG and WG updates and wrap-up | [Video](https://www.youtube.com/watch?v=YmwDyC4xixM) |

@@ -60,6 +60,6 @@ Tracking for to-do items, due dates, owners, and notes
 
 | Session | Recording |
 | --- | --- |
-| Opening and steering committee update | [Video](https://lf-aidata.atlassian.net/wiki/rest/api/content/14092138/child/attachment/att14092275/download) |
-| Community presentations | [Video](https://lf-aidata.atlassian.net/wiki/rest/api/content/14092138/child/attachment/att14092276/download) |
-| SIG and WG updates and wrap-up | [Video](https://lf-aidata.atlassian.net/wiki/rest/api/content/14092138/child/attachment/att14092278/download) |
+| Opening and steering committee update | [Video](recordings/01-opening.mp4) |
+| Community presentations | [Video](recordings/02-community-presentations.mp4) |
+| SIG and WG updates and wrap-up | [Video](recordings/03-sig-updates.mp4) |

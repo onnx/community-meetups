@@ -5,7 +5,7 @@
 
 Event planning and general information template below - To be updated by Event/Meeting Lead
 
-[Published October 2021 event page](https://lf-aidata.atlassian.net/wiki/spaces/DL/pages/14093194)
+[LF AI & Data event page](https://events.linuxfoundation.org/lf-ai-data-day-onnx-community-virtual-meetup-fall/)
 
 # Event/Meeting Details
 
@@ -70,7 +70,7 @@ Watch the [17 session recordings in timetable order](https://www.youtube.com/pla
 6. 09:15 - Intel OneAPI software stack: ONNX support for xPU hardware - [06 PDF](slides/06-oneapi.pdf)
 7. 09:25 - ONNX: Boosting PaddlePaddle Deployment in Industry - [07 PDF](slides/07-paddlepaddle.pdf)
 8. 09:35 - Auditing considerations for ONNX models and benchmarking with QuSandbox - [08 PDF](slides/08-auditing.pdf)
-9. 09:45 - TVM: Dynamic shapes, control flow, and quantization with a compiler - [Original slides link (unavailable)](https://drive.google.com/file/d/1f3JhHn2Ed8_t_y1p-XXyOjWo3dLYi3wd/view?usp=sharing)
+9. 09:45 - TVM: Dynamic shapes, control flow, and quantization with a compiler - Slides unavailable
 10. 09:55 - Place of ONNX in OpenVINO ecosystem - [10 PDF](slides/10-openvino.pdf)
 11. 10:05 - Triton and ONNX Runtime - [11 PDF](slides/11-triton.pdf)
 12. 10:10 - Architecture/Infrastructure SIG Update - [12 PDF](slides/12-architecture-infrastructure.pdf)
@@ -91,7 +91,7 @@ Watch the [17 session recordings in timetable order](https://www.youtube.com/pla
 | | 10 minutes | **#6 Intel® OneAPI software stack: ONNX Support for xPU hardware** <br/> Speaker: Kiefer Kuah (Intel) | [06 PDF](slides/06-oneapi.pdf), [YouTube](https://youtu.be/caiPAg9ybTM), [Twitter,](https://twitter.com/onnxai/status/1471249286113284098?s=20) LinkedIn, Facebook |
 | | 10 minutes | **#7 ONNX: Boosting PaddlePaddle Deployment in Industry** <br/> Speaker: Jiajun Jiang (Baidu) | [07 PDF](slides/07-paddlepaddle.pdf), [YouTube](https://youtu.be/ysDnZ_tgRhM), [Twitter,](https://twitter.com/onnxai/status/1474023302582571008?s=20) LinkedIn, Facebook |
 | | 10 minutes | **#8 Auditing considerations for ONNX models and benchmarking with** **QuSandbox** <br/> Speaker: Sri Krishnamurthy (QuantUniversity) | [08 PDF](slides/08-auditing.pdf), [YouTube](https://youtu.be/mKMS_apB1VQ), [Twitter](https://twitter.com/onnxai/status/1478099683683692544?s=20), LinkedIn, Facebook |
-| | 10 minutes | **#9 TVM: Dynamic shapes, control flow, and quantization with a compiler** <br/> Speaker: Jason Knight (OctoML) and Andrew Luo (OctoML) | [Original slides link (unavailable)](https://drive.google.com/file/d/1f3JhHn2Ed8_t_y1p-XXyOjWo3dLYi3wd/view?usp=sharing), [Recording](https://drive.google.com/file/d/1D6REGncdAlnuLInAgUX6FDBPudekWTZ4/view?usp=sharing), [YouTube](https://youtu.be/JzHNyDcGUHI), [Twitter,](https://twitter.com/onnxai/status/1481325337069830144?s=20) LinkedIn, Facebook |
+| | 10 minutes | **#9 TVM: Dynamic shapes, control flow, and quantization with a compiler** <br/> Speaker: Jason Knight (OctoML) and Andrew Luo (OctoML) | Slides unavailable, [YouTube](https://youtu.be/JzHNyDcGUHI), [Twitter,](https://twitter.com/onnxai/status/1481325337069830144?s=20) LinkedIn, Facebook |
 | | 10 minutes | **#10: Place of ONNX in OpenVINO ecosystem** <br/> Speaker: Sergey Lyalin (Intel) | [10 PDF](slides/10-openvino.pdf), [YouTube](https://youtu.be/QsiQcTH4uGw), [Twitter](https://twitter.com/onnxai/status/1484175093458632706?s=20), LinkedIn, Facebook |
 | | 10 minutes | **#11: Triton & ONNX Runtime** <br/> Speaker: Ashwini Khade (Microsoft), Mahan Salehi (Nvidia) | [11 PDF](slides/11-triton.pdf), [YouTube](https://youtu.be/7l-wZz0qq4k), [Twitter](https://twitter.com/onnxai/status/1486506248195301377?s=20), LinkedIn, Facebook |
 | **10:10 AM PST** | 50 minutes | SIGs and WGs Updates - Agenda Review, Host: ONNX SC Member | |
