@@ -9,12 +9,14 @@ Slide PDFs are numbered in agenda order within each meetup. A gap means that the
 
 Community Meetups are held at least once a year. Content from previous community meetups can be found here:
 
-- 2020.04.09: [2020.04](2020.04)
-- 2020.10.14: [2020.10](2020.10)
-- 2021.03.24: [2021.03](2021.03)
-- 2021.10.21: [2021.10](2021.10)
-- 2022.06.24: [2022.06](2022.06)
-- 2023.06.28: [2023.06](2023.06)
-- 2024.06.28: [2024.06](2024.06)
-- 2025.06.09: [2025.06](2025.06)
-- 2026.06.26: [2026.06](2026.06)
+| Meetup | Date | Host | Location |
+| --- | --- | --- | --- |
+| [2026.06](2026.06) | June 26, 2026 | Microsoft | Mountain View, California, and livestream |
+| [2025.06](2025.06) | June 9, 2025 | Intel | Santa Clara, California, and online |
+| [2024.06](2024.06) | June 28, 2024 | AMD | San Jose, California |
+| [2023.06](2023.06) | June 28, 2023 | NVIDIA | Santa Clara, California |
+| [2022.06](2022.06) | June 24, 2022 | Microsoft | Mountain View, California, and online |
+| [2021.10](2021.10) | October 21, 2021 | LF AI & Data | Online |
+| [2021.03](2021.03) | March 24, 2021 | Baidu | Online |
+| [2020.10](2020.10) | October 14, 2020 | Amazon | Online |
+| [2020.04](2020.04) | April 9, 2020 | IBM | Online |

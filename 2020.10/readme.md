@@ -31,35 +31,35 @@ Tracking for to-do items, due dates, owners, and notes
 
 ## Final schedule, presentations and recordings
 
-| Time | Duration | Topic / Speaker | Presentation (Link) |
-| --- | --- | --- | --- |
-| **7:00am** | **25m** | **Event Kickoff** | [Combined workshop slides (PDF)](slides/supplement-01-combined-slides.pdf) |
-| 7:00 | 5m | Opening and Welcome | [01–02 PDF](slides/01-02-opening-and-community-update.pdf) |
-| 7:05 | 20m | ONNX Community & LF AI Update ONNX Steering Committee | [01–02 PDF](slides/01-02-opening-and-community-update.pdf) |
-| **7:25am** | **100m** | **Partner's and User's Presentations** |  |
-| 7:25 | 10 | Extract the maximum benefits of ONNX to shorten your development cycle time and reduce guesswork. Patrick St-Amant, Zetane. | [03 PDF](slides/03-zetane.pdf) |
-| 7:35 | 10 | ONNX at OneFlow. Jianhao Zhang, OneFlow. | [04 PDF](slides/04-oneflow.pdf) |
-| 7:45 | 10 | Efficient inference of transformers models: Collaboration highlights between Hugging Face & ONNX Runtime. Morgan Funtowicz, Huggingface | [05 PDF](slides/05-transformers-inference.pdf) |
-| 7:55 | 10 | Flows and Tools to map ONNX Neural Networks on Micro-controllers. Danilo Pau, ST Micro. | [06 PDF](slides/06-microcontrollers.pdf) |
-| 8:05 | 10 | Neural Automation: Fusion of Automation and Data Science. Fabian Bause, Beckhoff Automation. | [07 PDF](slides/07-neural-automation.pdf) |
-| 8:15 | 10 | ONNX Runtime updates: mobile, quantization, training, and more. Faith Xu, Microsoft. | [08 PDF](slides/08-onnx-runtime.pdf) |
-| 8:25 | 10 | Apache TVM and ONNX, what can ONNX do for DL Compilers (and vice versa)? Jason Knight, OctoML. | [09 PDF](slides/09-tvm.pdf) |
-| 8:35 | 10 | ONNX Support in the MLIR Compiler: Approach and Status. Alexandre Eichenberger, IBM Research | [10 PDF](slides/10-mlir.pdf) |
-| 8:45 | 10 | Hummingbird. Matteo Interlandi, Microsoft. | [11 PDF](slides/11-hummingbird.pdf) |
-| 8:55 | 10 | Q/DQ is all you need. Neta Zmora, NVIDIA | [12 PDF](slides/12-quantize-dequantize.pdf) |
-| **9:05am** | **10m** | **Break** |  |
-| **9:15am** | **45m** | **SIG's and WG's Updates and Discussions** |  |
-| 9:15 | 10 | Architecture/Infrastructure SIG Update. Ashwini Khade, Microsoft | [13 PDF](slides/13-architecture-infrastructure.pdf) |
-| 9:25 | 10 | Operators SIG Update. Michał Karzyński, Intel and Emad Barsoum, Microsoft | [14 PDF](slides/14-operators.pdf) |
-| 9:35 | 10 | Converters SIG Update. Chin Huang, IBM and Guenther Schmuelling, Microsoft | [15 PDF](slides/15-converters.pdf) |
-| 9:45 | 10 | Model Zoo/Tutorials SIG Update. Wenbing Li, Microsoft and Vinitra Swamy, Microsoft | [16 PDF](slides/16-model-zoo.pdf) |
-| 9:55 | 5 | Q&A / Open Discussions |  |
-| **10am** | **total 180m** | **End** | [Earlier combined workshop slides (PDF)](slides/supplement-02-earlier-combined-slides.pdf) |
+| Time | Duration | Topic / Speaker | Slides | Recording |
+| --- | --- | --- | --- | --- |
+| **7:00am** | **25m** | **Event Kickoff** | [Combined workshop slides (PDF)](slides/supplement-01-combined-slides.pdf) |  |
+| 7:00 | 5m | Opening and Welcome | [01–02 PDF](slides/01-02-opening-and-community-update.pdf) | [Part 1 (MP4)](recordings/01-opening.mp4) |
+| 7:05 | 20m | ONNX Community & LF AI Update ONNX Steering Committee | [01–02 PDF](slides/01-02-opening-and-community-update.pdf) | [Part 1 (MP4)](recordings/01-opening.mp4) |
+| **7:25am** | **100m** | **Partner's and User's Presentations** |  |  |
+| 7:25 | 10 | Extract the maximum benefits of ONNX to shorten your development cycle time and reduce guesswork. Patrick St-Amant, Zetane. | [03 PDF](slides/03-zetane.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 7:35 | 10 | ONNX at OneFlow. Jianhao Zhang, OneFlow. | [04 PDF](slides/04-oneflow.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 7:45 | 10 | Efficient inference of transformers models: Collaboration highlights between Hugging Face & ONNX Runtime. Morgan Funtowicz, Huggingface | [05 PDF](slides/05-transformers-inference.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 7:55 | 10 | Flows and Tools to map ONNX Neural Networks on Micro-controllers. Danilo Pau, ST Micro. | [06 PDF](slides/06-microcontrollers.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 8:05 | 10 | Neural Automation: Fusion of Automation and Data Science. Fabian Bause, Beckhoff Automation. | [07 PDF](slides/07-neural-automation.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 8:15 | 10 | ONNX Runtime updates: mobile, quantization, training, and more. Faith Xu, Microsoft. | [08 PDF](slides/08-onnx-runtime.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 8:25 | 10 | Apache TVM and ONNX, what can ONNX do for DL Compilers (and vice versa)? Jason Knight, OctoML. | [09 PDF](slides/09-tvm.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 8:35 | 10 | ONNX Support in the MLIR Compiler: Approach and Status. Alexandre Eichenberger, IBM Research | [10 PDF](slides/10-mlir.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 8:45 | 10 | Hummingbird. Matteo Interlandi, Microsoft. | [11 PDF](slides/11-hummingbird.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| 8:55 | 10 | Q/DQ is all you need. Neta Zmora, NVIDIA | [12 PDF](slides/12-quantize-dequantize.pdf) | [Part 2 (MP4)](recordings/02-community-presentations.mp4) |
+| **9:05am** | **10m** | **Break** |  |  |
+| **9:15am** | **45m** | **SIG's and WG's Updates and Discussions** |  |  |
+| 9:15 | 10 | Architecture/Infrastructure SIG Update. Ashwini Khade, Microsoft | [13 PDF](slides/13-architecture-infrastructure.pdf) | [Part 3 (MP4)](recordings/03-sig-updates.mp4) |
+| 9:25 | 10 | Operators SIG Update. Michał Karzyński, Intel and Emad Barsoum, Microsoft | [14 PDF](slides/14-operators.pdf) | [Part 3 (MP4)](recordings/03-sig-updates.mp4) |
+| 9:35 | 10 | Converters SIG Update. Chin Huang, IBM and Guenther Schmuelling, Microsoft | [15 PDF](slides/15-converters.pdf) | [Part 3 (MP4)](recordings/03-sig-updates.mp4) |
+| 9:45 | 10 | Model Zoo/Tutorials SIG Update. Wenbing Li, Microsoft and Vinitra Swamy, Microsoft | [16 PDF](slides/16-model-zoo.pdf) | [Part 3 (MP4)](recordings/03-sig-updates.mp4) |
+| 9:55 | 5 | Q&A / Open Discussions |  |  |
+| **10am** | **total 180m** | **End** | [Earlier combined workshop slides (PDF)](slides/supplement-02-earlier-combined-slides.pdf) |  |
 
 ## Recordings
 
 | Session | Recording |
 | --- | --- |
-| Opening and steering committee update | [Video](recordings/01-opening.mp4) |
-| Community presentations | [Video](recordings/02-community-presentations.mp4) |
-| SIG and WG updates and wrap-up | [Video](recordings/03-sig-updates.mp4) |
+| Part 1: Opening and steering committee update | [Video](recordings/01-opening.mp4) |
+| Part 2: Community presentations | [Video](recordings/02-community-presentations.mp4) |
+| Part 3: SIG and WG updates and wrap-up | [Video](recordings/03-sig-updates.mp4) |
